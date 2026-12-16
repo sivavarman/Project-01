@@ -31,7 +31,6 @@ img { display: block; max-width: 100%; }
 
 .site-shell {
   width: 100%;
-  max-width: 1200px;
   margin: 0 auto;
   background: var(--white);
   overflow: hidden;
